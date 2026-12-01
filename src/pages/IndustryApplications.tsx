@@ -201,8 +201,8 @@ const IndustryApplications = () => {
                   <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
               </div>
-              <h3>技术领先</h3>
-              <p>拥有自主研发的核心技术和算法，保持技术领先优势，为客户提供最先进的解决方案。</p>
+              <h3>自主研发</h3>
+              <p>拥有自主研发的核心技术和算法，持续打磨产品能力，为客户提供可靠、可落地的解决方案。</p>
             </div>
             <div className="advantage-item">
               <div className="advantage-icon">

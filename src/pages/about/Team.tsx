@@ -11,7 +11,7 @@ const Team = () => {
   const coreValues = [
     {
       title: '创新',
-      description: '不断突破技术边界，为客户提供更优质的产品和服务。',
+      description: '持续改进技术，为客户提供更实用、可靠的产品和服务。',
       icon: '🚀'
     },
     {
@@ -25,8 +25,8 @@ const Team = () => {
       icon: '👥'
     },
     {
-      title: '卓越',
-      description: '追求卓越，不断提升产品和服务质量。',
+      title: '品质',
+      description: '持续打磨产品与服务，把每一处细节做好。',
       icon: '🏆'
     }
   ];
@@ -38,7 +38,7 @@ const Team = () => {
       <header className="page-header">
         <div className="container">
           <h1>我们的团队</h1>
-          <p>由行业顶尖人才组成的专业团队</p>
+          <p>一支专注智能语音技术的务实团队</p>
         </div>
       </header>
 
