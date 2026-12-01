@@ -80,6 +80,7 @@ const Navbar = () => {
       subMenus: [
         { title: '公司简介', path: ROUTES.aboutCompany },
         { title: '团队介绍', path: ROUTES.aboutTeam },
+        { title: '加入我们', path: ROUTES.aboutCareers },
         { title: '联系我们', path: ROUTES.contact },
       ],
     },

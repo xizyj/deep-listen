@@ -4,7 +4,7 @@ import '../styles/Contact.css';
 /** 滨河路17号1幢（临安青山湖）坐标，GCJ-02 / 高德 */
 const OFFICE = {
   name: '深聆科技',
-  address: '浙江省杭州市临安区青山湖街道滨河路17号1幢2216室',
+  address: '杭州市临安区青山湖街道滨河路17号1幢2216室',
   lng: 119.8436,
   lat: 30.2463,
 }
@@ -56,7 +56,7 @@ const Contact = () => {
                 </svg>
               </div>
               <h3>公司地址</h3>
-              <p>浙江省杭州市临安区青山湖街道滨河路17号1幢2216室</p>
+              <p>杭州市临安区青山湖街道滨河路17号1幢2216室</p>
             </div>
             <div className="contact-info-item">
               <div className="contact-icon">

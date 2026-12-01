@@ -49,6 +49,7 @@ const Footer = () => {
             <ul className="footer-links">
               <li><Link to={ROUTES.aboutCompany}>公司简介</Link></li>
               <li><Link to={ROUTES.aboutTeam}>团队介绍</Link></li>
+              <li><Link to={ROUTES.aboutCareers}>加入我们</Link></li>
               <li><Link to={ROUTES.contact}>联系我们</Link></li>
             </ul>
           </div>
@@ -56,7 +57,7 @@ const Footer = () => {
           <div className="footer-column">
             <h4>联系我们</h4>
             <ul className="footer-contact">
-              <li>地址：浙江省杭州市临安区青山湖街道滨河路17号1幢2216室</li>
+              <li>地址：杭州市临安区青山湖街道滨河路17号1幢2216室</li>
               <li>电话：18626895139</li>
               <li>邮箱：support@deeplisten.cn</li>
             </ul>

@@ -11,6 +11,7 @@ import Contact from './pages/Contact'
 import Company from './pages/about/Company'
 import Team from './pages/about/Team'
 import News from './pages/about/News'
+import Careers from './pages/about/Careers'
 import SoftwareSolution from './pages/solutions/SoftwareSolution'
 import DeviceCloudPlatformSolution from './pages/solutions/DeviceCloudPlatformSolution'
 import IntelligentHardwareSolution from './pages/solutions/IntelligentHardwareSolution'
@@ -46,6 +47,7 @@ function AppRoutes() {
       <Route path="/about/company" element={<Company />} />
       <Route path="/about/team" element={<Team />} />
       <Route path="/about/news" element={<News />} />
+      <Route path="/about/careers" element={<Careers />} />
       <Route path="/contact" element={<Contact />} />
     </Routes>
   )

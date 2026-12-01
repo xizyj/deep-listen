@@ -77,7 +77,7 @@ const Team = () => {
             <h2>加入我们</h2>
             <p>我们正在寻找有才华、有激情的人才加入我们的团队，共同推动智能语音技术的发展。</p>
             <div className="join-button">
-              <Link to={ROUTES.contact} className="btn btn-primary">联系我们</Link>
+              <Link to={ROUTES.aboutCareers} className="btn btn-primary">查看招聘岗位</Link>
             </div>
           </div>
         </div>

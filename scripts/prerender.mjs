@@ -45,6 +45,7 @@ const routes = [
   '/about/company',
   '/about/team',
   '/about/news',
+  '/about/careers',
   '/contact',
 ]
 

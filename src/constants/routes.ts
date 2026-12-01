@@ -18,5 +18,6 @@ export const ROUTES = {
   aboutCompany: '/about/company',
   aboutTeam: '/about/team',
   aboutNews: '/about/news',
+  aboutCareers: '/about/careers',
   contact: '/contact',
 } as const

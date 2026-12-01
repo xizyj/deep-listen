@@ -29,6 +29,7 @@ const routes = [
   { path: '/about/company', priority: '0.7', changefreq: 'monthly' },
   { path: '/about/team', priority: '0.6', changefreq: 'monthly' },
   { path: '/about/news', priority: '0.7', changefreq: 'weekly' },
+  { path: '/about/careers', priority: '0.7', changefreq: 'weekly' },
   { path: '/contact', priority: '0.85', changefreq: 'monthly' },
 ]
 
